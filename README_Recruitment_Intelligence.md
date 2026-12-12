@@ -1,4 +1,4 @@
-<img width="864" height="484" alt="Dashboard-Image" src="https://github.com/user-attachments/assets/6b975d86-75ad-4cca-bf75-1b8ff5f89fbd" />
+<img width="794" height="497" alt="image" src="https://github.com/user-attachments/assets/8006e8cd-7d72-41eb-8a89-4feb3be3ff80" />
 
 
 # Recruitment Intelligence & Hiring Analytics Dashboard
