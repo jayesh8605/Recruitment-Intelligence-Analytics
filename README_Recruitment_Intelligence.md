@@ -1,3 +1,6 @@
+<img width="864" height="484" alt="Dashboard-Image" src="https://github.com/user-attachments/assets/6b975d86-75ad-4cca-bf75-1b8ff5f89fbd" />
+
+
 # Recruitment Intelligence & Hiring Analytics Dashboard
 
 An end-to-end data analytics portfolio project exploring the recruitment
