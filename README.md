@@ -1,4 +1,4 @@
-<img width="786" height="491" alt="Dashboard-Image" src="https://github.com/user-attachments/assets/acec8f17-00b4-41c3-b6ca-0296b3a550e8" />
+<img width="794" height="496" alt="Dashboard-Image" src="https://github.com/user-attachments/assets/fd79330b-a331-4860-b607-9b3deae35d67" />
 
 # Recruitment Intelligence Analytics
 
@@ -189,10 +189,10 @@ The analytical workflow covers recruitment source analysis, application trends, 
 - The project does not validate the predictive accuracy or fairness of an actual AI screening model.
 - The findings should not be interpreted as real-world recruitment performance.
 
-
 ## Author
 
 **Jayesh Mahajan**
+
 
 **Technical Skills:** SQL | PostgreSQL | Power BI | DAX | Excel
 
